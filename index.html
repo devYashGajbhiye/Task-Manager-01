@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="todo-container">
+    <div class="todo-top">
+      <h2>Todo List</h2>
+      <p>Organize your day, boost your productivity</p>
+    </div>
+
+    <div class="todo-input">
+      <input type="text" id="todoInput" placeholder="Add a new task...">
+      <button id="addTask">Add</button>
+    </div>
+
+    <div class="todo-filter">
+        <button class="filter active">All Tasks</button>
+        <button class="filter">Active</button>
+        <button class="filter">Completed</button>
+    </div>
+
+    <ul id="todoList"></ul>
+
+    <div class="footer">
+        <span id="taskCount">0 tasks</span>
+        <span id="completedCount">0 completed</span>
+    </div>
+</div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
